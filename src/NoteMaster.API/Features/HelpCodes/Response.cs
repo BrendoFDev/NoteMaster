@@ -52,5 +52,20 @@ namespace NoteMaster.API.Features.HelpCodes
                 _ => controller.StatusCode(500, new { result.Errors })
             };
         }
+
+        public static IActionResult ToActionResult(this Result result, ControllerBase controller)
+        {
+            if (result.IsSuccess)
+                return controller.Ok();
+
+            return result.Type switch
+            {
+                ResultType.NotFound => controller.NotFound(new { result.Errors }),
+                ResultType.BadRequest => controller.BadRequest(new { result.Errors }),
+                ResultType.Unauthorized => controller.Unauthorized(new { result.Errors }),
+                _ => controller.StatusCode(500, new { result.Errors })
+            };
+        }
+
     }
 }

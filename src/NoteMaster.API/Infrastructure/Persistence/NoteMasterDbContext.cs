@@ -9,6 +9,7 @@ namespace NoteMaster.API.Infrastructure.Persistence
 
         public DbSet<User> Users => Set<User>();
         public DbSet<Note> Notes => Set<Note>();
+        public DbSet<Movimentation> Movimentations => Set<Movimentation>();
         public DbSet<Tag> Tags => Set<Tag>();
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)

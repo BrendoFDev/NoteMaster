@@ -1,11 +1,13 @@
 using FluentValidation;
 using MediatR;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
+using Microsoft.Data.Sqlite;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.IdentityModel.Tokens;
 using NoteMaster.API.Infrastructure.Auth;
 using NoteMaster.API.Infrastructure.Cryptography;
 using NoteMaster.API.Infrastructure.Persistence;
+using System.Data;
 using System.Text;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -22,6 +24,9 @@ builder.Services.AddEndpointsApiExplorer();
 
 builder.Services.AddMediatR(cfg =>
     cfg.RegisterServicesFromAssembly(typeof(Program).Assembly));
+
+builder.Services.AddTransient<IDbConnection>(sp =>
+            new SqliteConnection(sp.GetRequiredService<IConfiguration>().GetConnectionString("Default")));
 
 builder.Services.AddValidatorsFromAssemblyContaining<Program>();
 builder.Services.AddSingleton<EncryptionService>();

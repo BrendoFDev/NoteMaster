@@ -1,10 +1,11 @@
 {
   "version": 2,
-  "dgSpecHash": "zuzvIfbVXTw=",
+  "dgSpecHash": "HPBhgpUe6s8=",
   "success": true,
   "projectFilePath": "C:\\Users\\brend\\source\\repos\\NoteMaster\\src\\NoteMaster.API\\NoteMaster.API.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\brend\\.nuget\\packages\\bcrypt.net-next\\4.2.0\\bcrypt.net-next.4.2.0.nupkg.sha512",
+    "C:\\Users\\brend\\.nuget\\packages\\dapper\\2.1.79\\dapper.2.1.79.nupkg.sha512",
     "C:\\Users\\brend\\.nuget\\packages\\fluentvalidation\\12.1.1\\fluentvalidation.12.1.1.nupkg.sha512",
     "C:\\Users\\brend\\.nuget\\packages\\fluentvalidation.dependencyinjectionextensions\\12.1.1\\fluentvalidation.dependencyinjectionextensions.12.1.1.nupkg.sha512",
     "C:\\Users\\brend\\.nuget\\packages\\humanizer.core\\2.14.1\\humanizer.core.2.14.1.nupkg.sha512",

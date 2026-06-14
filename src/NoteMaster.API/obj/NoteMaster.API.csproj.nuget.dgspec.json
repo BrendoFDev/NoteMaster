@@ -57,6 +57,10 @@
               "target": "Package",
               "version": "[4.2.0, )"
             },
+            "Dapper": {
+              "target": "Package",
+              "version": "[2.1.79, )"
+            },
             "FluentValidation": {
               "target": "Package",
               "version": "[12.1.1, )"

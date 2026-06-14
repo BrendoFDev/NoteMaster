@@ -1,12 +1,37 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\brend\\source\\repos\\NoteMaster\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6A525582-D60C-0FC1-F5FA-D8F6F78566B9}|src\\NoteMaster.API\\NoteMaster.API.csproj|c:\\users\\brend\\source\\repos\\notemaster\\src\\notemaster.api\\features\\note\\notescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A525582-D60C-0FC1-F5FA-D8F6F78566B9}|src\\NoteMaster.API\\NoteMaster.API.csproj|solutionrelative:src\\notemaster.api\\features\\note\\notescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 211,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "NotesController.cs",
+              "DocumentMoniker": "C:\\Users\\brend\\source\\repos\\NoteMaster\\src\\NoteMaster.API\\Features\\Note\\NotesController.cs",
+              "RelativeDocumentMoniker": "src\\NoteMaster.API\\Features\\Note\\NotesController.cs",
+              "ToolTip": "C:\\Users\\brend\\source\\repos\\NoteMaster\\src\\NoteMaster.API\\Features\\Note\\NotesController.cs",
+              "RelativeToolTip": "src\\NoteMaster.API\\Features\\Note\\NotesController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T19:11:58.479Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }
